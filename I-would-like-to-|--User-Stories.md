@@ -8,6 +8,7 @@ As a STORE, I would like to...
 
 As a PLAYER, I would like to...
 > * ... login to the system using my Discord account and not have to register to the system. 
+> * ... be able to choose the language used by the system UI, choosing between Polish and English. 
 > * ... see the availability of TABLES and MATS to use during the upcoming MEETING. 
 > * ... see the waiting list of PLAYERS who declared readiness to play during the upcoming MEETING.
 > * ... see the list of scheduled MATCHES that are going to take place during the upcoming MEETING.
