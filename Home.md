@@ -1,2 +1,2 @@
-* [What is what - key concepts](https://github.com/szymonblaszczyk/Gralnia-Meneli-Wiki/wiki/What-is-what---key-concepts)
+* [What is what - key concepts](https://github.com/szymonblaszczyk/Gralnia-Meneli-Wiki/wiki/What-is-what-%7C-Key-Concepts)
 * [I would like to - user stories]()
