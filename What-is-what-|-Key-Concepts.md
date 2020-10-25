@@ -23,7 +23,7 @@ The TABLE is what it is - a table, flat top, four legs. TABLES in the STORE hard
 
 Special MATS are used to play our GAMES as per their rules. They provide a restricted play area to use throughout the MATCH, create a firm grip for the miniatures' bases to prevent accidental displacement, and as they come with a custom **printed texture**, they create the thematic vibe for the playthrough. 
 
-MATS differ with the **prints** on top of them to choose from as well as with their **size**, each of which fit different FORMATS in different GAMES we play. A single mat can also have one or two **sides**. Different sides will, of course, have the same **size* but because of their **print** they might fit one GAME better than the other.  
+MATS differ with the **prints** on top of them to choose from as well as with their **size**, each of which fit different FORMATS in different GAMES we play. A single mat can also have one or two **sides**. Different sides will, of course, have the same **size** but because of their **print** they might fit one GAME better than the other.  
 
 ## GAME
 
